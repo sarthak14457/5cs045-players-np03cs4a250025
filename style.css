@@ -1,0 +1,86 @@
+*{
+	margin: 0;
+}
+table,th,td{
+	border: 1px solid black;
+	border-collapse: collapse;
+
+}a{
+	text-decoration-style:none ;
+	color: black;
+	text-decoration-line: none;
+}
+td{
+	padding: 16px;
+	width: 200px;
+}
+table{
+	margin: 12px;
+}
+form{
+	width: 60%;
+	border:1px solid black ;
+	height: 28vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-around;
+	margin-left: 42px;
+}
+form>div{
+	margin-buttom: 12px;
+
+}
+
+tr:nth-child(even){
+	background-color:white ;
+	color: black;
+	border: none;
+}
+tr:nth-child(odd){
+	background-color:black ;
+	color: white;
+	border: none;
+}
+button{
+	background-color: rgba(255, 0, 0, 0.6);;
+	width: 6vw;
+	height: 34px;
+	margin: 12px;
+	border-radius: 20px;
+ color: white;
+ /*border: 1 px solid brown;*/
+}
+button:hover{
+	background-color: green;
+}
+tr:nth-child(even):hover{
+	background-color:brown ;
+	color: white;
+	
+}
+tr:nth-child(odd):hover{
+	background-color:skyblue ;
+	color: black;
+	
+}
+
+#age{
+	background-color: black;
+	color: white;
+	border: none;
+	padding: 8px;
+
+margin-left: 44px;
+}#name{
+	background-color: black;
+	color: white;
+	border: none;
+	padding: 8px;
+}#city{
+	background-color: black;
+	color: white;
+	border: none;
+	padding: 8px;
+	margin-left: 20px;
+}
